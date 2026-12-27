@@ -10,6 +10,12 @@ Training deep reinforcement learning agents in complex environments is sample-in
 
 Our results show that easy-only training produces the strongest paddle-control policies (mean score of 39.56 on hard difficulty), outperforming hard-only training (31.71) despite never training on hard difficulty.
 
+## Agent Demo
+
+![Easy-only DQN agent playing Atari Breakout on hard difficulty](assets/easy-on-hard.gif)
+
+The Easy-only agent scores 9 points in this 10-second clip on hard difficulty. The agent was trained exclusively on easy difficulty for 2.5 million steps.
+
 ## Method
 
 Atari Breakout features an easy mode with a standard paddle size and a hard mode with a half-size paddle. The agent starts training on the easy mode and transitions to the hard mode partway through the training process. Additionally, we evaluate a reverse curriculum, training on hard and transitioning to easy, to assess whether training on harder scenarios early develops more effective strategies than easy-only training.
