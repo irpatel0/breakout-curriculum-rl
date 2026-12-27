@@ -1,4 +1,23 @@
-checkpoints/
+# Python
 __pycache__/
-logs/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
 .venv/
+venv/
+.env
+
+# Training outputs and local backups
+checkpoints/
+logs/
+backup/
+*.pth
+*.pt
+events.out.tfevents.*
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
